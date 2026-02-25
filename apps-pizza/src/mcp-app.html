@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Order</title>
+  <script type="module" src="./mcp-app.ts"></script>
+  <style>
+    body { font-family: sans-serif; padding: 20px; max-width: 400px; }
+    label { display: block; margin: 8px 0; }
+    input[type=text] { width: 100%; padding: 6px; margin: 4px 0 12px; box-sizing: border-box; }
+    button { background: #e44; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; }
+    #result { margin-top: 16px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2>🍕 Pizza Order</h2>
+  <form id="form">
+    <div id="menu"></div>
+    <br/>
+    <input type="text" id="name" placeholder="Your name" required />
+    <input type="text" id="address" placeholder="Delivery address" required />
+    <button type="submit">Order Now</button>
+  </form>
+  <div id="result"></div>
+</body>
+</html>
